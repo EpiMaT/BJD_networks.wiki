@@ -12,7 +12,7 @@ Generating networks can follow many rules.  We always assume BJD is fixed.  You 
 * Aged_Network
 
 Our goal is to use BJD matrix to generate an aged  bipartite network which is changing through time. 
-Each node in the network has four attributes: age, gender,  degree,  primary_partner, and avg_cont.
+Each node in the network has four attributes: age, gender,  degree,  primary_partner, and avg_cont:
 
 
 age: an integer which is age of the node.
