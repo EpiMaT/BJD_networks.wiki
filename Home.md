@@ -29,5 +29,5 @@ primary_partner: a  node label which is the main neighbor of the node, that is t
 
 avg_cont: is a vale in domain [0,1] which is the average sex per partner per unit time (unit time is day).
 
-# * Network Generation:
+### # * Network Generation:
 
