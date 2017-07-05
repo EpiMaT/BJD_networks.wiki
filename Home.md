@@ -31,6 +31,11 @@ avg_cont: is a vale in domain [0,1] which is the average sex per partner per uni
 
 ### # * Network Generation
 
+Types of generation for a Bipartite network that exactly matches a given BJD
+ - Random (how we choose edge/node matters, as we've seen; there are many ways to randomly generate)
+ - set some edges as 'Primary', and don't change them.  dynamically change all other edges
+ - 'grouped' by property (such as age)
+
 1. The first step is generating the background bipartite network  (the network at time 0). The function **Generate_Aged_Network.py**  get the BJD matrix and a method of generation and assigns a network.This network has a soft age condition, which means nodes and half of their neighbors have age difference of at most 2 years.
 2. In  the next step, we choose primary partners for lower nodes (men) based on their age and their partner’s age and degree, these primary partners are kept forever, the rest are casual partners whom are changed in the next time step (6 month later) , the script **find_primary_partners.py**  get the network from previous step and give it back with  nodes assigned primary partners, which means it adds the primary_partner attributes.
 3. The generated network is kept for 6 months, after 6 months nodes are changing their casual (non-primary) neighbors. The script **Next_Aged_Net.py** get the current network and changes all its edges. To find new  neighbors for a typical node **x**, the code Next_Aged_Net.py looks at the proper nodes with the minimumum distance to it, and try to find new neighbors from them, that is first it look at nodes with distance 3 to find new neighbors, if there was nothing it  looks at the nodes with distance 5 and so on so forth. Therefore, Next_Aged_Net.py ends up with a new network with the same degree and joint-degree distribution as previous network.
