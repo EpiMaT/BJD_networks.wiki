@@ -1,24 +1,22 @@
-Definitions:
-*bipartite* -- a bipartite network can have its nodes put into two groups, where there are no edges within a group.  we call these upper and lower and nodes.
-
-*BJD* -- bipartite joint degree matrix.  M by N matrix, entries, E_{m,n} are how many upper nodes of degree m have edges with lower nodes of degree n
-
 Generating networks can follow many rules.  We always assume BJD is fixed.  You can bias edge/node choice in many ways (paper).
-
-* Aged_Network
 
 Our goal is to use BJD matrix to generate an aged  bipartite network which is changing through time. 
 Each node in the network has four attributes: age, gender,  degree,  primary_partner, and avg_cont:
 
-age, (15..), an integer which is age of the node.
+### Definitions
+*bipartite*, a bipartite network can have its nodes put into two groups, where there are no edges within a group.  we call these upper and lower and nodes.
 
-gender, {0,1}, this is the bipartite identifier, for our version, males are the lower node, females are the upper nodes.
+*BJD -- bipartite joint degree matrix*, M by N matrix, the entries E_{m,n}, are how many upper nodes of degree m have edges with lower nodes of degree n.
 
-degree, (1..), an integer which is the number of neighbors for each node.
+*age*, (15..), an integer which is age of the node.
 
-primary_partner, <string>, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
+*gender*, {0,1}, this is the bipartite identifier, for our version, males are the lower node, females are the upper nodes.
 
-avg_cont, [0,1], the average count of transmissible events (sex) per partner per unit time (unit time is day).
+*degree*, (1..), an integer which is the number of neighbors for each node.
+
+*primary_partner*, <string>, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
+
+*avg_cont*, [0,1], the average count of transmissible events (sex) per partner per unit time (unit time is day).
 
 ### Network Generation
 
