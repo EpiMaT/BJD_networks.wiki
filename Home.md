@@ -30,7 +30,7 @@ Types of generation for a Bipartite network that exactly matches a given BJD
 *primary_partner*, node_id, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
 
 ### Aged Network
-
+#### Definitions 
 *age*, (15..), an integer which is age of the node.
 
 Generating networks can follow many rules.  We always assume BJD is fixed.  You can bias edge/node choice in many ways (paper).
