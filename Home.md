@@ -1,5 +1,6 @@
+### Bipartite Network Generation
 
-### Definitions
+#### Definitions
 *bipartite*, a bipartite network can have its nodes put into two groups, where there are no edges within a group.  we call these upper and lower and nodes.
 
 *BJD--bipartite joint degree matrix*, M by N matrix, the entries E_{m,n}, are how many upper nodes of degree m have edges with lower nodes of degree n.
@@ -28,9 +29,7 @@ Types of generation for a Bipartite network that exactly matches a given BJD
 #### Definitions 
 *primary_partner*, node_id, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
 
-
-
-## Aged Network
+### Aged Network
 
 *age*, (15..), an integer which is age of the node.
 
