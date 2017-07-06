@@ -27,7 +27,7 @@ primary_partner: a  node label which is the main neighbor of the node, that is t
 
 avg_cont: is a vale in domain [0,1] which is the average sex per partner per unit time (unit time is day).
 
-### # * Network Generation
+### Network Generation
 
 Types of generation for a Bipartite network that exactly matches a given BJD
  - Random (how we choose edge/node matters, as we've seen; there are many ways to randomly generate)
