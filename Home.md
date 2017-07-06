@@ -3,29 +3,22 @@ Definitions:
 
 *BJD* -- bipartite joint degree matrix.  M by N matrix, entries, E_{m,n} are how many upper nodes of degree m have edges with lower nodes of degree n
 
-
 Generating networks can follow many rules.  We always assume BJD is fixed.  You can bias edge/node choice in many ways (paper).
-
 
 * Aged_Network
 
 Our goal is to use BJD matrix to generate an aged  bipartite network which is changing through time. 
 Each node in the network has four attributes: age, gender,  degree,  primary_partner, and avg_cont:
 
+age, (15..), an integer which is age of the node.
 
-age: an integer which is age of the node.
+gender, {0,1}, this is the bipartite identifier, for our version, males are the lower node, females are the upper nodes.
 
+degree, (1..), an integer which is the number of neighbors for each node.
 
-gender: 0 (male, or lower nodes) or 1(female, or upper nodes)
+primary_partner, <string>, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
 
-
-degree: an integer which is the number of neighbors for each node.
-
-
-primary_partner: a  node label which is the main neighbor of the node, that is they always stay each others neighbor. We only define primary_partner for lower nodes (males).
-
-
-avg_cont: is a vale in domain [0,1] which is the average sex per partner per unit time (unit time is day).
+avg_cont, [0,1], the average count of transmissible events (sex) per partner per unit time (unit time is day).
 
 ### Network Generation
 
