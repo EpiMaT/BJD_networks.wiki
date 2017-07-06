@@ -1,5 +1,4 @@
 ### Bipartite Network Generation
-
 #### Definitions
 *bipartite*, a bipartite network can have its nodes put into two groups, where there are no edges within a group.  we call these upper and lower and nodes.
 
@@ -9,8 +8,7 @@
 
 *degree*, (1..), an integer which is the number of neighbors for each node.
 
-
-*avg_cont*, [0,1], the average count of transmissible events (sex) per partner per unit time (unit time is day).
+*avg_count*, [0,1], the average count of transmissible events (sex) per partner per unit time (unit time is day).
 
 ### Network Generation
 
