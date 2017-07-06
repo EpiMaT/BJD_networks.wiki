@@ -6,7 +6,7 @@ Each node in the network has four attributes: age, gender,  degree,  primary_par
 ### Definitions
 *bipartite*, a bipartite network can have its nodes put into two groups, where there are no edges within a group.  we call these upper and lower and nodes.
 
-*BJD -- bipartite joint degree matrix*, M by N matrix, the entries E_{m,n}, are how many upper nodes of degree m have edges with lower nodes of degree n.
+*BJD--bipartite joint degree matrix*, M by N matrix, the entries E_{m,n}, are how many upper nodes of degree m have edges with lower nodes of degree n.
 
 *age*, (15..), an integer which is age of the node.
 
