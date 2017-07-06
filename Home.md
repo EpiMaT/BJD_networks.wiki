@@ -14,7 +14,7 @@ Each node in the network has four attributes: age, gender,  degree,  primary_par
 
 *degree*, (1..), an integer which is the number of neighbors for each node.
 
-*primary_partner*, <string>, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
+*primary_partner*, node_id, a node label which is the main neighbor of the node, that is they always stay each others neighbor.  We only define primary_partner for lower nodes (males).
 
 *avg_cont*, [0,1], the average count of transmissible events (sex) per partner per unit time (unit time is day).
 
